@@ -1,0 +1,116 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Home — Hero & landing",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Login.dc.html",
+      "x": 1520,
+      "y": 0,
+      "w": 1440,
+      "h": 900,
+      "title": "Log in",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Signup.dc.html",
+      "x": 3040,
+      "y": 0,
+      "w": 1440,
+      "h": 980,
+      "title": "Create account",
+      "is_interactive": true
+    },
+    {
+      "file": "AgentDetail.dc.html",
+      "x": 3040,
+      "y": 1100,
+      "w": 1440,
+      "h": 1560,
+      "title": "Agent detail & plans",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Dashboard.dc.html",
+      "x": 1520,
+      "y": 1100,
+      "w": 1440,
+      "h": 1500,
+      "title": "User panel — app (Good Morning, Inbox, Agents, Set up, Account)",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Store.dc.html",
+      "x": 4560,
+      "y": 0,
+      "w": 1440,
+      "h": 6600,
+      "title": "Agent Marketplace — 39-agent catalogue",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "HowItWorks.dc.html",
+      "x": 6080,
+      "y": 0,
+      "w": 1440,
+      "h": 3000,
+      "title": "How it works",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "FAQ.dc.html",
+      "x": 7600,
+      "y": 0,
+      "w": 1440,
+      "h": 1500,
+      "title": "FAQ",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "HeyTagDock.dc.html",
+      "x": 9120,
+      "y": 0,
+      "w": 420,
+      "h": 640,
+      "title": "Hey TAG assistant (shared component)",
+      "is_interactive": true
+    }
+  ],
+  "annotations": [
+    {
+      "id": "t1",
+      "x": 0,
+      "y": -320,
+      "w": 240,
+      "maxW": 8000,
+      "text": "Hey TAG — new UI",
+      "kind": "title1"
+    },
+    {
+      "id": "image-g9zgq8",
+      "kind": "image",
+      "x": 2442,
+      "y": 892,
+      "w": 292,
+      "h": 377,
+      "src": "./assets/3beb9fa900e643ce27e0f300bdb36550.png",
+      "alt": "download"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
